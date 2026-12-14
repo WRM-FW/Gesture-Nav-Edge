@@ -1,5 +1,12 @@
 # 手势导航 · Hand Gesture Navigator（Microsoft Edge 扩展）
 
+<p align="center">
+  <a href="https://img.shields.io/badge/Edge-Extension-0078D7"><img src="https://img.shields.io/badge/Edge-Extension-0078D7?logo=microsoftedge&logoColor=white" alt="Edge Extension"></a>
+  <a href="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E"><img src="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript"></a>
+  <a href="https://img.shields.io/badge/MediaPipe-Hands-0097A7"><img src="https://img.shields.io/badge/MediaPipe-Hands-0097A7?logo=mediapipe&logoColor=white" alt="MediaPipe"></a>
+  <a href="https://img.shields.io/badge/Processing-Local%20Only-2E8B57"><img src="https://img.shields.io/badge/Processing-Local%20Only-2E8B57" alt="Local Processing"></a>
+</p>
+
 > **项目定位**：这是一个基于浏览器手势识别的 Edge 手势导航**实验项目**，
 > 用来尝试通过摄像头手势完成页面缩放、视频控制、关闭标签页等操作。
 > **纯属图一乐，实用价值有限**——请把它当作一个好玩的原型，而不是成熟的生产力工具。
